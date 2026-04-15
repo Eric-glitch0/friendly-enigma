@@ -1,0 +1,4 @@
+Name: Eric, Age: 23, Favorite Number: 3.2, Likes Python: yes
+Name: Alvera, Age: 20, Favorite Number: 1.2, Likes Python: no
+Name: Eric, Age: 34, Favorite Number: 34.0, Likes Python: no
+Name: eric, Age: 23, Favorite Number: 12.0, Likes Python: yes

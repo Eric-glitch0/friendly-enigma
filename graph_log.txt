@@ -1,0 +1,6 @@
+Line graph saved as line_graph.png
+Bar graph saved as bar_graph.png
+Line graph saved as line_graph.png
+Bar graph saved as bar_graph.png
+Line graph saved as line_graph.png
+Bar graph saved as bar_graph.png

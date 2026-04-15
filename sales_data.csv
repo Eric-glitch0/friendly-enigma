@@ -1,0 +1,11 @@
+Month,Salesperson,Sales,Region,Expenses
+Jan,Eric,3200,North,3000
+Jan,Mary,5400,East,4500
+Feb,John,6100,South,5100
+Feb,Eric,4500,North,4000
+Mar,Mary,7000,East,6500
+Mar,John,3000,South,2000
+Apr,Eric,5200,North,5000
+Apr,Mary,8000,East,7600
+May,John,4000,South,3800
+May,Eric,6800,North,6500
